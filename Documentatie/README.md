@@ -6,7 +6,7 @@ Hier staat alle documentatie van het team voor het examenproject Claim the Relic
 | --- | --- |
 | GDD | Game Design Document van Scrapyard Smelters |
 | UserStories | User stories met acceptatiecriteria |
-| Wireframes | UI wireframes en de schermafbeeldingen als PNG |
+| Wireframes | UI wireframes als PNG |
 | Testen | Testideeën en risicoanalyse |
 | Onderzoek | Onderzoek naar 3 moderne games |
 | Diagrammen | Class diagram en activity diagram |
